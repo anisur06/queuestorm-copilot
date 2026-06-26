@@ -1,0 +1,17 @@
+{
+  "ticket_id": "TKT-001",
+  "relevant_transaction_id": "TXN-9101",
+  "evidence_verdict": "consistent",
+  "case_type": "wrong_transfer",
+  "severity": "medium",
+  "department": "dispute_resolution",
+  "agent_summary": "The customer claims they sent 5000 taka to a wrong number. Cross-referencing with the transaction logs confirms a completed transfer of 5000 taka to counterparty +8801719876543 matching the timeframe.",
+  "recommended_next_action": "Escalate to the dispute resolution team for verification. Any eligible amount will be returned through official channels following standard operating protocols.",
+  "customer_reply": "We have successfully logged your dispute regarding the transfer to +8801719876543. Our team is investigating the transaction, and any eligible amount will be returned through official channels.",
+  "human_review_required": true,
+  "confidence": 1.0,
+  "reason_codes": [
+    "wrong_number_transfer",
+    "verified_log_match"
+  ]
+}
